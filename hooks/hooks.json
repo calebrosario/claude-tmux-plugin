@@ -1,0 +1,29 @@
+{
+  "description": "Tmux pane lifecycle hooks for Claude Code subagents",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash $CLAUDE_TMUX_PLUGIN_DIR/hooks/tmux-agent-open.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Agent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash $CLAUDE_TMUX_PLUGIN_DIR/hooks/tmux-agent-close.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

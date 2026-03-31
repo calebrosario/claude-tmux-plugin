@@ -1,0 +1,12 @@
+{
+  "name": "claude-tmux-plugin",
+  "version": "1.0.0",
+  "description": "Tmux integration for Claude Code — spawns live panes showing subagent context and auto-closes them on completion",
+  "author": {
+    "name": "calebrosario"
+  },
+  "repository": "https://github.com/calebrosario/claude-tmux-plugin",
+  "homepage": "https://github.com/calebrosario/claude-tmux-plugin",
+  "license": "MIT",
+  "keywords": ["tmux", "subagent", "visibility", "hooks"]
+}

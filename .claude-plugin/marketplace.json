@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-tmux-plugin",
+  "description": "Tmux integration for Claude Code subagent visibility",
+  "owner": {
+    "name": "calebrosario"
+  },
+  "plugins": [
+    {
+      "name": "claude-tmux-plugin",
+      "description": "Spawns tmux panes showing subagent context in real-time, auto-closes on completion",
+      "version": "1.0.0",
+      "author": {
+        "name": "calebrosario"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/calebrosario/claude-tmux-plugin",
+      "tags": ["tmux", "subagent", "visibility", "hooks", "observability"]
+    }
+  ],
+  "version": "1.0.0"
+}
