@@ -46,7 +46,7 @@ PANE_ID=$(cat "$PANE_FILE")
 # Signal the watcher loop to show completion
 touch "$SIGNAL_FILE"
 
-# Give the pane time to self-close gracefully
+# Give the pane 4s to self-close gracefully
 sleep 4
 
 # Force-kill if still alive

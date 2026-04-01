@@ -38,11 +38,9 @@ fi
 DISPLAY_LABEL="${AGENT_NAME:-$AGENT_DESC}"
 DISPLAY_FILE="${TRACK_DIR}/${SAFE_ID}.display"
 SIGNAL_FILE="${TRACK_DIR}/${SAFE_ID}.done"
+PANE_HEIGHT="${CLAUDE_TMUX_PANE_HEIGHT:-12}"
 
 rm -f "$SIGNAL_FILE"
-
-# Configurable pane height (default 12 lines)
-PANE_HEIGHT="${CLAUDE_TMUX_PANE_HEIGHT:-12}"
 
 cat > "$DISPLAY_FILE" <<EOF
 ┌─────────────────────────────────────────────────────┐
@@ -81,7 +79,7 @@ WATCHER_EOF
 chmod +x "$WATCHER"
 
 # Spawn the tmux pane
-PANE_ID=$(tmux split-window -v -l "$PANE_HEIGHT" -d -P -F '#{pane_id}' "bash ${WATCHER}")
+PANE_ID=$(tmux split-window -v -l "$PANE_HEIGHT" -d -P -F '#{pane_id}' "bash ${WATCHER}" 2>/dev/null) || exit 0
 
 # Track pane for the close hook
 printf '%s' "$PANE_ID" > "${TRACK_DIR}/${SAFE_ID}.pane"
