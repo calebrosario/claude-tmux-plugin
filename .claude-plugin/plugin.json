@@ -7,6 +7,6 @@
   },
   "repository": "https://github.com/calebrosario/claude-tmux-plugin",
   "homepage": "https://github.com/calebrosario/claude-tmux-plugin",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["tmux", "subagent", "visibility", "hooks"]
 }

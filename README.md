@@ -110,7 +110,7 @@ claude-tmux-plugin/
 │       └── SKILL.md         # Setup instructions
 ├── install.sh               # Automated installer
 ├── uninstall.sh             # Automated uninstaller
-├── LICENSE                  # MIT
+├── LICENSE            # MITNC-1.0
 └── README.md
 ```
 
@@ -129,4 +129,4 @@ claude-tmux-plugin/
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE)
